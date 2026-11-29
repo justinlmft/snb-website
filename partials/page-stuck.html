@@ -128,6 +128,19 @@
     transition:transform var(--dur) var(--ease),background var(--dur) var(--ease),color var(--dur) var(--ease);
     -webkit-tap-highlight-color:transparent}
   .sk-root .sk-btn:hover{background:transparent;color:var(--ink);text-decoration:none}
+  /* /stuck newsletter box (2026-11-27): replaces the Circle invite link that tagged "stuck state: X".
+     Posts {email,state} to the app server (kit-sync), which adds the person to Kit and tags their state. */
+  .sk-root .sk-kit{display:flex;flex-wrap:wrap;gap:var(--space-snug);margin-top:var(--space-snug);max-width:var(--measure)}
+  .sk-root .sk-kit-in{flex:1 1 220px;min-height:44px;padding:0 16px;border:1px solid var(--ink-80);border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:16px}
+  .sk-root .sk-kit-in:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .sk-root .sk-kit-btn{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+  .sk-root .sk-kit-btn:hover{background:var(--ink);color:var(--on-ink)}
+  .sk-root .sk-kit-btn[disabled]{opacity:.5;cursor:default}
+  .sk-root .sk-kit-msg{flex-basis:100%;margin:0;font-size:16px;line-height:24px;color:var(--ink-80)}
+  .sk-root .sk-kit-msg:empty{display:none}
+  .sk-root .sk-kit [hidden]{display:none}
+  .sk-root .sk-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .sk-root .sk-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .sk-root .sk-btn:active{transform:scale(.985)}
   .sk-root .sk-btn::after{content:"\2192";color:inherit;transition:transform var(--dur) var(--ease)}   /* button arrow matches text, NOT colored/sky */
   .sk-root .sk-btn:hover::after{transform:translateX(3px)}
@@ -356,7 +369,7 @@
     </ul>
     <div class="sk-mirror" id="sk-mirror" aria-live="polite"></div>
     <div class="sk-mirror-cta" id="sk-mirror-cta">
-      <p><strong>You don&rsquo;t have to do anything with this yet.</strong> Recognizing your state is the whole first step, and it&rsquo;s enough for today. But if you&rsquo;d rather not just sit with it, you can do a practice right now, in this browser. It starts with one check-in, so it meets you where you actually are today. About two minutes, or about six for the longer one.</p>
+      <p><strong>You don&rsquo;t have to do anything with this yet.</strong> Recognizing your state is the whole first step, and it&rsquo;s enough. But if you&rsquo;d rather not just sit with it, you can do a practice right now, in this browser. It starts with one check-in, so it meets you where you actually are. About two minutes, or about six for the longer one.</p>
       <a class="sk-btn" id="sk-mirror-practice" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-checklist" data-cta="checklist" data-ga-cta="door_stuck">Do a practice now</a>
       <p class="sk-fine">No account. No card. Nothing to keep up with.</p>
     </div>
@@ -422,9 +435,10 @@
         <p>And here&rsquo;s the hopeful part: shutdown is a state, not a sentence. Bodies that learned to power down can learn, gradually, that it&rsquo;s safe to power back up.</p>
         <p class="sk-blog"><a href="https://www.stucknotbroken.com/c/blog/understanding-dorsal-vagal-shutdown">Read about understanding dorsal vagal shutdown</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing shutdown is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing shutdown is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-shutdown" data-cta="state-shutdown" data-ga-cta="stuck_state_invite" data-ga-state="shutdown">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=729dee61ca277d16459e0ddbba362e4ac75ba92d-03c022ae-a6b8-42d2-ad90-d41e1cc2a46e">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="shutdown" novalidate><label class="sk-vh" for="kit-shutdown">Your email</label><input class="sk-kit-in" type="email" id="kit-shutdown" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="shutdown">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -437,9 +451,10 @@
         <p>There is real hope here. Think of it this way: all that energy locked inside you is capacity. It&rsquo;s drive, momentum, and aliveness waiting for the brake to ease.</p>
         <p class="sk-blog"><a href="https://www.stucknotbroken.com/the-three-stuck-states">Read about recovering from stuck freeze</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing freeze is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing freeze is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-freeze" data-cta="state-freeze" data-ga-cta="stuck_state_invite" data-ga-state="freeze">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=b441843df352710b3641cd0c6fa40216aee9d196-2b730fc1-bd9f-4bd8-9d53-fe75b85e34dc">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="freeze" novalidate><label class="sk-vh" for="kit-freeze">Your email</label><input class="sk-kit-in" type="email" id="kit-freeze" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="freeze">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -452,9 +467,10 @@
         <p>A reframe: flight energy is the same energy as motivation, productivity, creativity, and play... once it has somewhere to go and the safety state to carry it.</p>
         <p class="sk-blog"><a href="https://www.stucknotbroken.com/c/public_resources/flight-fight-hub">Explore the Flight/Fight Hub</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing flight is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing flight is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-flight" data-cta="state-flight" data-ga-cta="stuck_state_invite" data-ga-state="flight">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=fa107486ee31341ae766bdce5739d7a5fd14693b-c157bcb8-468e-4ac9-bf16-eddbba3fc379">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="flight" novalidate><label class="sk-vh" for="kit-flight">Your email</label><input class="sk-kit-in" type="email" id="kit-flight" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="flight">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -467,9 +483,10 @@
         <p>Some hope: fight energy matures into something valuable. It becomes the ability to say no, to stand your ground, to protect without exploding. The fire isn&rsquo;t the problem. It just needs a fireplace.</p>
         <p class="sk-blog"><a href="https://www.justinlmft.com/post/anger-irritation-symptoms-of-the-fight-state">Read about anger and irritation in the fight state</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing fight is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing fight is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-fight" data-cta="state-fight" data-ga-cta="stuck_state_invite" data-ga-state="fight">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=fc8a8cba4673d38b3a41a091d89ded902bff6084-64637354-38ba-425e-af19-8c4ead24cf10">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="fight" novalidate><label class="sk-vh" for="kit-fight">Your email</label><input class="sk-kit-in" type="email" id="kit-fight" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="fight">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -483,9 +500,10 @@
         <p>The hope: your attunement to others is real skill. Once it becomes a choice instead of a reflex, it&rsquo;s one of your best qualities, not your cage.</p>
         <p class="sk-blog"><a href="https://www.youtube.com/watch?v=oi_G-18c1nA">Watch the fawn podcast episode</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing the pattern is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing the pattern is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-fawn" data-cta="state-fawn" data-ga-cta="stuck_state_invite" data-ga-state="fawn">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=555560a33228dae52c1510a1329904886feabe31-bd7ea869-d4a2-4d2d-8c03-6a39e82c3ebb">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="fawn" novalidate><label class="sk-vh" for="kit-fawn">Your email</label><input class="sk-kit-in" type="email" id="kit-fawn" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="fawn">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -498,9 +516,10 @@
         <p>The hope: all that vigilance was intelligence in service of survival. The same perceptiveness, pointed at your own needs, becomes self-knowledge.</p>
         <p class="sk-blog"><a href="https://www.justinlmft.com/post/appeasement-polyvagal-theory">Read about appeasement through the Polyvagal lens</a></p>
         <div class="sk-seccta">
-          <p>You don&rsquo;t have to do anything with this yet, recognizing the pattern is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are today. No account, no card.</p>
+          <p>You don&rsquo;t have to do anything with this yet, recognizing the pattern is the first step. But if you&rsquo;d like to start working with it now, you can do a practice right here in your browser. It opens with a check-in, so it meets you where you actually are. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-appease" data-cta="state-appease" data-ga-cta="stuck_state_invite" data-ga-state="appease">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=23e566a270344c3d77deadee670ed8ffea2d5af8-3f7a3b37-badc-47aa-9577-fee4e158d495">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="appease" novalidate><label class="sk-vh" for="kit-appease">Your email</label><input class="sk-kit-in" type="email" id="kit-appease" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="appease">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -512,9 +531,10 @@
         <p>If you skipped the checklist above, <a href="#narrow">try it now</a>; that&rsquo;s exactly what it&rsquo;s for.</p>
         <p class="sk-blog"><a href="https://www.stucknotbroken.com/polyvagal-theory-introduction">Start with the Polyvagal Theory introduction</a></p>
         <div class="sk-seccta">
-          <p>Not sure is a fine place to start. You don&rsquo;t need a label to begin: you can do a practice right here in your browser. It opens with a check-in and meets you wherever you are today, whichever state you&rsquo;re in. No account, no card.</p>
+          <p>Not sure is a fine place to start. You don&rsquo;t need a label to begin: you can do a practice right here in your browser. It opens with a check-in and meets you wherever you are, whichever state you&rsquo;re in. No account, no card.</p>
           <a class="sk-btn" href="https://app.stucknotbroken.com/?start=practice&amp;src=stuck-not-sure" data-cta="state-not-sure" data-ga-cta="stuck_state_invite" data-ga-state="not-sure">Do a practice now</a>
-          <p class="sk-secalt">Prefer a slower start? <a href="https://www.stucknotbroken.com/join?invitation_token=8f0023c8367219898c7e9dc16b6dc3511abebf37-88765183-a268-46ed-8d2e-d882e9408e52">Join the Unstucking Academy free tier</a> for customized pointers, free Mindful Moment practices, and free resources. No credit card, no catch.</p>
+          <p class="sk-secalt">Prefer a slower start? Get my free weekly email. Each week, you get the new podcast episode as an easy read, plus invites to my live events. You can unsubscribe anytime.</p>
+          <form class="sk-kit" data-state="not-sure" novalidate><label class="sk-vh" for="kit-not-sure">Your email</label><input class="sk-kit-in" type="email" id="kit-not-sure" name="email" placeholder="Your email" autocomplete="email" required><input class="sk-hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="sk-kit-btn" type="submit" data-ga-cta="stuck_newsletter" data-ga-state="not-sure">Send me the weekly email</button><p class="sk-kit-msg" role="status" aria-live="polite"></p></form>
         </div>
       </div>
     </details>
@@ -530,6 +550,28 @@
     <p class="sk-disc">Disclaimer: Everything on this page is for educational purposes and self-understanding: it can help you recognize patterns in your own experience and apply language to them. This is not a diagnosis, not therapy, and not a substitute for care from a professional who knows you. Bring this to their attention to get their insights along with your own. And if you don&rsquo;t have a professional yet, please reach out to a therapist or doctor where you live.</p>
   </div>
 </section>
+<script>
+/* /stuck newsletter box -> kit-sync (2026-11-27). The page never waits on Kit: the server answers at once. */
+(function(){
+  "use strict";
+  var URL_="https://piutnzwpbrydyipwaocl.supabase.co/functions/v1/kit-sync";
+  var FALLBACK="https://stucknotbroken.kit.com/b5af6006a3";
+  var RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  Array.prototype.forEach.call(document.querySelectorAll(".sk-root .sk-kit"),function(f){
+    var inp=f.querySelector(".sk-kit-in"),btn=f.querySelector(".sk-kit-btn"),msg=f.querySelector(".sk-kit-msg"),hp=f.querySelector(".sk-hp");
+    f.addEventListener("submit",function(e){
+      e.preventDefault();
+      var email=(inp.value||"").trim();
+      if(!RE.test(email)){msg.textContent="Please check your email address.";inp.focus();return;}
+      btn.disabled=true;msg.textContent="Sending\u2026";
+      fetch(URL_,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({web:"stuck",email:email,state:f.getAttribute("data-state"),hp:hp.value})})
+        .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+        .then(function(){inp.value="";inp.hidden=true;btn.hidden=true;msg.textContent="Thank you. Your first weekly email is on its way soon.";})
+        .catch(function(){btn.disabled=false;msg.innerHTML="That didn\u2019t go through. You can <a href=\""+FALLBACK+"\">sign up here</a> instead.";});
+    });
+  });
+})();
+</script>
 </div><!-- /.sk-root -->
 <script>
 (function(){
