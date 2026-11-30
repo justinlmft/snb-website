@@ -361,8 +361,9 @@
     display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:var(--gap);
     align-items:stretch;
   }
-  .ap-plans > .ap-plan{grid-column:span 6
+  .ap-plans > .ap-plan{grid-column:span 4
   }
+  @media (min-width:720px) and (max-width:959.98px){ .ap-plans > .ap-plan{grid-column:span 6} .ap-plans > .ap-plan:last-child{grid-column:1 / -1} }
   @media (max-width:719.98px){ .ap-plans > .ap-plan{grid-column:1 / -1} .ap-plans{row-gap:var(--space-block)} }
   .ap-plan{
     position:relative; display:flex; flex-direction:column;
@@ -787,6 +788,7 @@
           <li>Your check-in history</li>
           <li>Every Learn article (your data in it comes with Self-Regulator)</li>
           <li>A short daily reflection</li>
+          <li>Mindful Moment, a live practice with me</li>
         </ul>
         <a class="ap-cta ap-cta--ghost" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page-free" data-cta="plan-free" data-ga-cta="door_app" data-ga-placement="pricing_free">Do a practice now</a>
       </div>
@@ -813,8 +815,31 @@
         <a class="ap-cta" data-cta="plan-paid" data-ga-cta="door_app" data-ga-placement="pricing_signup"
            href="https://app.stucknotbroken.com/?start=signup&amp;plan=monthly&amp;src=app-page-paid">Subscribe · $12/mo</a>
       </div>
+    
+      <div class="ap-plan">
+        <h3>Co-Regulator</h3>
+        <p class="ap-plan-note">Everything in Self-Regulator, plus:</p>
+
+        <div class="ap-price-block">
+          <div class="ap-price"><b>$24</b><span>/ mo</span></div>
+          <p class="ap-price-sub">Billed monthly, cancel anytime</p>
+        </div>
+
+        <ul class="ap-feat">
+          <li>Capacity Builder: live group practice with me, on video</li>
+          <li>Mindful Reflection, a live practice</li>
+          <li>A monthly live Q&amp;A with me, plus past Q&amp;As</li>
+          <li>The member discussion space</li>
+          <li>Private messages with me</li>
+          <li>A small group, capped at 100 members</li>
+        </ul>
+
+        <p class="ap-policy">Renews automatically. Cancel any time from settings. No refunds or pauses.</p>
+        <a class="ap-cta ap-cta--ghost" data-cta="plan-coreg" data-ga-cta="door_app" data-ga-placement="pricing_coreg"
+           href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg">Join Co-Regulator</a>
+      </div>
     </div>
-    <div class="ap-terms"><p>Prefer people in the room? Co-Regulator is the same work with others: live practice with me and a monthly Q&amp;A. $24 a month, cancel anytime. <a href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg">Join Co-Regulator &rarr;</a></p></div>
+
     </div>
   </div>
 </section>
