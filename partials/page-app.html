@@ -489,8 +489,18 @@
   .ap-tiers > div{display:grid; grid-template-columns:128px minmax(0,1fr); gap:var(--space-stack); align-items:baseline}
   .ap-tiers dt{font-weight:600; color:var(--label); font-size:16px; line-height:24px}
   .ap-tiers dd{margin:0; font-size:16px; line-height:24px; color:var(--secondary-label)}
+  .ap-hero-ctas{display:flex; flex-wrap:wrap; gap:var(--space-snug); margin-top:var(--space-block)}
+  .ap-tiers dt a{color:inherit; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
   @media (max-width:719.98px){ .ap-tiers > div{grid-template-columns:1fr; gap:0} }
 
+  .ap-reasons{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); margin:var(--space-block) 0 0}
+  .ap-reasons > div{border-top:1px solid var(--hairline); padding-top:var(--space-group)}
+  .ap-reasons h3{font-size:20px; line-height:28px; margin:0 0 var(--space-bound)}
+  .ap-reasons p{font-size:16px; line-height:24px; margin:0; color:var(--secondary-label)}
+  .ap-root .ap-reasons figure{margin:var(--space-group) 0 0} .ap-root .ap-reasons figure img{max-width:260px; width:100%; height:auto}
+  .ap-stats{grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:var(--space-block)}
+  .ap-root .ap-reasons p.ap-stat-num{font-size:clamp(48px,7vw,72px); line-height:1; letter-spacing:-.03em; font-weight:600; color:var(--label); margin:0 0 var(--space-bound)}
+  @media (max-width:719.98px){ .ap-reasons{grid-template-columns:1fr; row-gap:var(--space-group)} }
   .ap-steps{list-style:none; margin:var(--space-block) 0 0; padding:0;
     display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:var(--gap)}
   .ap-steps > li{grid-column:span 4}
@@ -585,23 +595,14 @@
 ===================================================================================== -->
 <header class="ap-hero">
   <div class="ap-page">
-    <div class="ap-byline">
-      <p class="ap-eyebrow">The Stuck Not Broken app</p>
-    </div>
-
-    <h1>A self-regulation practice built for you, that changes with you.</h1>
+    <h1>Build <span style="white-space:nowrap">self-regulation.</span><br> Not dependence.</h1>
 
     <p class="ap-lede">
-      As you report how your system is doing, the app builds custom self-regulation practices for you
-      and only you.
+      An emotional regulation tool for people who are serious about their self-development. It's designed to help you need it less.
     </p>
 
-    <dl class="ap-tiers">
-      <div><dt>Free</dt><dd>Check-ins, guided mindfulness, and every Learn article. (No card required.)</dd></div>
-      <div><dt>Self-Regulator</dt><dd>$12 a month, cancel anytime. Custom practices, the full Unstucking Pathway, your data in Learn, and full reflections.</dd></div>
-    </dl>
-
-    <p><a class="ap-cta" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page" data-cta="hero" data-ga-cta="door_app" data-ga-placement="hero">Do a practice now</a></p>
+    <p class="ap-hero-ctas"><a class="ap-cta" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page" data-cta="hero" data-ga-cta="door_app" data-ga-placement="hero">Start free</a>
+      <a class="ap-cta ap-cta--ghost" href="#whats-free" data-cta="hero-pricing">See pricing</a></p>
   </div>
 </header>
 
@@ -615,40 +616,45 @@
 <section class="ap-sec" id="how-it-works">
   <div class="ap-page">
     <h2>How it works</h2>
-    <p>Every visit follows the same four steps, and takes a few minutes.</p>
 
-    <ol class="ap-steps ap-steps--4">
+    <div class="ap-reasons">
+      <div><h3>Start as you are.</h3><p>No generic calm-down scripts. You don't need to sit still, and you can be anxious or numb. You learn to work with your emotions as they are.</p>
+        <figure><img src="https://justinlmft.github.io/snb-website/img/app/2026-11/custom-practice.webp" width="620" height="1342" loading="lazy" decoding="async" alt="A practice chosen for you: why it was chosen and what to expect."></figure></div>
+      <div><h3>Take the next step.</h3><p>You wouldn't lift more than you can, or run farther than your body allows. Emotional regulation works the same way. New skills open as you build mastery.</p>
+        <figure><img src="https://justinlmft.github.io/snb-website/img/app/2026-11/pathway.webp" width="620" height="1342" loading="lazy" decoding="async" alt="The Unstucking Pathway: your progress through the stages, with the next lesson to continue."></figure></div>
+      <div><h3>Do what works.</h3><p>Identify what helps you regulate most, and focus your efforts on what works.</p>
+        <figure><img src="https://justinlmft.github.io/snb-website/img/app/2026-11/you.webp" width="620" height="1342" loading="lazy" decoding="async" alt="Your patterns: your most regulated day and the practices that help you most."></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="ap-sec" id="one-visit">
+  <div class="ap-page">
+    <h2>Practice self-regulation</h2>
+
+    <ol class="ap-steps">
       <li>
         <p class="ap-stepn"><span class="ap-n">1</span></p>
-        <h3>You check in</h3>
-        <p>Three sliders tell the app how your system is doing, and it reads that back to you in one sentence. Check in as often as you like.</p>
+        <h3>Check in</h3>
+        <p>Answer three quick questions about how you're doing now.</p>
         <figure>
           <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/checkin.webp" width="620" height="1342" loading="lazy" decoding="async"
                alt="A check-in: three sliders, and the read-back: safety, low, with some freeze.">
         </figure>
       </li>
       <li>
-        <p class="ap-stepn"><span class="ap-n">2</span><span class="ap-tag">Self-Regulator</span></p>
-        <h3>It builds you a practice</h3>
-        <p>A self-regulation practice for this moment, with why it was chosen and what to expect. Every practice is written by Justin. Pick the voice and the background before you begin.</p>
-        <figure>
-          <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/custom-practice.webp" width="620" height="1342" loading="lazy" decoding="async"
-               alt="Your custom practice: why it was chosen for you, what to expect, and how it was tuned for you.">
-        </figure>
-      </li>
-      <li>
-        <p class="ap-stepn"><span class="ap-n">3</span></p>
-        <h3>You practice</h3>
-        <p>Follow the guidance. Along the way, you tap to tell it what your body is doing: chest or belly, shallow or full, tense or relaxed. Pause or end any time.</p>
+        <p class="ap-stepn"><span class="ap-n">2</span></p>
+        <h3>Practice</h3>
+        <p>Follow Justin's guided practice based on your current skill level.</p>
         <figure>
           <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/practice.webp" width="620" height="1342" loading="lazy" decoding="async"
                alt="During a practice: a breathing circle on a field of small heart, bolt and x shapes.">
         </figure>
       </li>
       <li>
-        <p class="ap-stepn"><span class="ap-n">4</span></p>
-        <h3>You see what shifted</h3>
-        <p>One question after: how does your system feel now? The app tells you what shifted, and learns what works for you.</p>
+        <p class="ap-stepn"><span class="ap-n">3</span></p>
+        <h3>Notice what changed</h3>
+        <p>Take a moment to see what shifted, even if it's small.</p>
         <figure>
           <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/after.webp" width="620" height="1342" loading="lazy" decoding="async"
                alt="Practice finished: something shifted toward connection.">
@@ -659,126 +665,103 @@
 </section>
 
 
-<!-- ========================= PATHWAY (V8 copy; V9 moves it after the visit and adds the screen) =========================
-     GMS prompt 2026-10-06, Justin-approved copy. No count of skills: the strip names where it starts, where it
-     goes, and that it moves when you do. The 49% line is the live groups, not the app (recomputed from 54%, 2026-10-22).
-=================================================================================================================== -->
-<section class="ap-sec" id="pathway">
-  <div class="ap-page">
-    <div class="ap-split">
-      <div>
-        <p class="ap-eyebrow">The Unstucking Pathway</p>
-        <h2>The skills, in order</h2>
-        <p>
-          The same path I teach in my live sessions and in my books: from the present moment and a sense of
-          safety to working with the defenses that keep you stuck. You choose the emotions you want to work with,
-          from easier to harder. The next skill opens when your practices show you can handle the last one, not
-          when you tick a box.
-        </p>
-      </div>
-      <figure>
-        <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/pathway.webp" width="620" height="1342" loading="lazy" decoding="async"
-             alt="The Unstucking Pathway in the app: your progress through Welcome and the three stages, with the next lesson to continue.">
-      </figure>
-    </div>
-
-    <ol class="ap-path">
-      <li>
-        <p class="ap-eyebrow">Start</p>
-        <h3>The present moment</h3>
-        <p>Noticing what is happening in your body now. The mindfulness practices are free.</p>
-      </li>
-      <li>
-        <p class="ap-eyebrow">Then</p>
-        <h3>A sense of safety</h3>
-        <p>Building the feeling that you are okay, so there is room to handle more.</p>
-      </li>
-      <li>
-        <p class="ap-eyebrow">Later</p>
-        <h3>Your body's defenses</h3>
-        <p>Working with the emotions that keep you stuck, one at a time, easier ones first.</p>
-      </li>
-    </ol>
-    <p class="ap-tiny ap-path-note">The rest of the Pathway comes with Self-Regulator.</p>
-
-    <p class="ap-proof">
-      In the first two Self-Regulation Simplified groups, people reported a 49% rise in confidence in their own
-      regulation. That came from the live groups, not the app.
-      <a href="https://www.stucknotbroken.com/self-regulation-simplified" data-ga-cta="efficacy_numbers">The numbers are here.</a>
-    </p>
-  </div>
-</section>
 
 
-<!-- ========================= LEARN (V8 copy, V9 screen) ========================= -->
-<section class="ap-sec" id="learn">
-  <div class="ap-page">
-    <div class="ap-split">
-      <div>
-        <p class="ap-eyebrow">Learn</p>
-        <h2>A truly personal blog</h2>
-        <p>
-          My blog posts, sections of my books and podcast episodes, with your own check-ins woven in. You don't
-          have to read something written for everyone and work out what applies to you. When I write about
-          freezing up, you see when it showed up for you this week. Every article is free. Your data in it comes
-          with Self-Regulator.
-        </p>
-      </div>
-      <figure>
-        <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/learn-article.webp" width="620" height="1342" loading="lazy" decoding="async"
-             alt="A Learn article on functional freeze, with a card from your own check-ins: your three readings over the last 7 days.">
-      </figure>
-    </div>
-  </div>
-</section>
 
 
-<!-- ========================= REFLECT AND YOU (V9: current screens) =========================
-     V8 copy. The two shots are the Reflect tab and the You tab from the current app.
-=========================================================================================== -->
-<section class="ap-sec" id="reflections">
-  <div class="ap-page">
-    <p class="ap-eyebrow">Reflections and the Journal</p>
-    <h2>Changes over time</h2>
-    <p>
-      See how you change across weeks, months, seasons and the year. A weekly read-back arrives every Sunday
-      morning, then monthly, seasonal and annual ones show the longer arc: what shifted, what held, and what
-      to watch for. A journal sits right beside them. A short daily reflection is free.
-    </p>
 
-    <div class="ap-duo">
-      <div>
-        <h3>Your reflections <span class="ap-tag">Self-Regulator</span></h3>
-        <p>Written from your own check-ins and practices, week by week up to the whole year: what's shifting, what to watch for, and your states charted over time.</p>
-        <figure>
-          <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/reflect.webp" width="620" height="1342" loading="lazy" decoding="async"
-               alt="Reflect: the monthly reflection 'November: more safety than October', and a short reflection for now.">
-        </figure>
-      </div>
-      <div>
-        <h3>Your patterns <span class="ap-tag">Self-Regulator</span></h3>
-        <p>See your most regulated day, which practices help you most, and how your sense of safety changes over time.</p>
-        <figure>
-          <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/you.webp" width="620" height="1342" loading="lazy" decoding="async"
-               alt="The You tab: Friday is your most regulated day.">
-        </figure>
-      </div>
-    </div>
-  </div>
-</section>
+
+
 
 
 <!-- ========================= §4 PRICING =========================
      Terms ABOVE the subscribe button (08 §8, audit finding 5). The two lists are written row for
      row so the difference reads at a glance. Monthly stays the default; annual shown in full.
 ============================================================== -->
+<section class="ap-sec" id="built-to-put-down">
+  <div class="ap-page">
+    <h2>Non-addictive on purpose.</h2>
+    <p>
+      There's nothing here to keep you scrolling or coming back out of habit. If it's working,
+      you'll need it less over time, not more. You're an adult who is serious about your emotional
+      health, and that's how you're treated.
+    </p>
+    <div class="snb-fit ap-fit">
+      <div>
+        <h3>What you won't find</h3>
+        <ul>
+          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Streak counters or badges</span></li>
+          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Treasure chests, costumes, or micro-transactions</span></li>
+          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Your data for sale</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>What you will find</h3>
+        <ul>
+          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>A tool you use when you want or need to</span></li>
+          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>Every practice written by me</span></li>
+          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>One clear price, and cancel any time from settings</span></li>
+          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>Your identifiable data, deletable any time</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ap-sec" id="voices">
+  <div class="ap-page">
+    <div class="ap-split ap-split-method">
+      <div>
+        <h2>Guided by me.</h2>
+        <p>I write every practice and record it in my voice. (Paid plans have an optional AI voice.)</p>
+        <p>It's the same method I teach in my live sessions and use with clients one-on-one.</p>
+      </div>
+      <figure class="ap-face"><img src="https://justinlmft.github.io/snb-website/img/justin-author.webp" alt="Justin Sunseri, who writes the practices." width="640" height="640" loading="lazy" decoding="async"><figcaption>Justin Sunseri</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ap-sec" id="does-it-work">
+  <div class="ap-page">
+    <h2>But does it work?</h2>
+    <p>Practices in the app can start and end with a check-in, and many ask how safe you feel along the way. Here's what members' answers show so far.</p>
+    <div class="ap-reasons ap-stats">
+      <div>
+        <p class="ap-stat-num">74%</p>
+        <h3>feel more connected</h3>
+        <p>People say they feel more connected and present after 74% of their practices.</p>
+      </div>
+      <div>
+        <p class="ap-stat-num">59%</p>
+        <h3>feel safer</h3>
+        <p>When people rate how safe they feel during a practice, it goes up 59% of the time. It drops only 1% of the time.</p>
+      </div>
+      <div>
+        <p class="ap-stat-num">76%</p>
+        <h3>move out of shutdown</h3>
+        <p>Of the practices that start in shutdown, 76% end somewhere else. More than half end in safety.</p>
+      </div>
+      <div>
+        <p class="ap-stat-num">65%</p>
+        <h3>ease out of freeze</h3>
+        <p>Of the practices that start in freeze, 65% end with freeze easing. Half end in safety.</p>
+      </div>
+    </div>
+    <p class="ap-proof">
+      These are early numbers from members' own answers in the app since July 2026. In my first two live
+      Self-Regulation Simplified groups, people also reported a 49% rise in confidence in their own regulation.
+      <a href="https://www.stucknotbroken.com/self-regulation-simplified" data-ga-cta="efficacy_numbers">See the numbers.</a>
+    </p>
+  </div>
+</section>
+
 <section class="ap-sec" id="whats-free">
   <div class="ap-page">
     <h2>Pricing</h2>
 
     <div class="ap-offer">
     <div class="ap-plans">
-      <div class="ap-plan">
+      <div class="ap-plan" id="plan-free">
         <h3>Free</h3>
         <div class="ap-price"><b>$0</b><span>forever, no card</span></div>
         <p class="ap-plan-note">Start practicing now</p>
@@ -793,7 +776,7 @@
         <a class="ap-cta ap-cta--ghost" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page-free" data-cta="plan-free" data-ga-cta="door_app" data-ga-placement="pricing_free">Do a practice now</a>
       </div>
 
-      <div class="ap-plan ap-plan--featured">
+      <div class="ap-plan ap-plan--featured" id="plan-self">
         <h3>Self-Regulator</h3>
         <p class="ap-plan-note">Everything in Free, plus:</p>
 
@@ -816,7 +799,7 @@
            href="https://app.stucknotbroken.com/?start=signup&amp;plan=monthly&amp;src=app-page-paid">Subscribe · $12/mo</a>
       </div>
     
-      <div class="ap-plan">
+      <div class="ap-plan" id="plan-coreg">
         <h3>Co-Regulator</h3>
         <p class="ap-plan-note">Everything in Self-Regulator, plus:</p>
 
@@ -849,21 +832,7 @@
      "Optional AI." Never deny AI in the app, never "every word is me" or "nothing to unlock" (GMS + Justin, 2026-10-06).
      The photo and the method line come from the retired "The method isn't new" section.
 =================================================================================== -->
-<section class="ap-sec" id="voices">
-  <div class="ap-page">
-    <div class="ap-split ap-split-method">
-      <div>
-        <h2>Whose voice you hear</h2>
-        <p>Every practice is written by me, in my voice. (With Self-Regulator you can choose an optional AI voice instead.)</p>
-        <p>
-          The method under the app is the one I've taught in my live sessions for years, and the one I use
-          with clients one-on-one. The app is a way to practice it on your own, in your own life.
-        </p>
-      </div>
-      <figure class="ap-face"><img src="https://justinlmft.github.io/snb-website/img/justin-author.webp" alt="Justin Sunseri, who writes the practices." width="640" height="640" loading="lazy" decoding="async"><figcaption>Justin Sunseri</figcaption></figure>
-    </div>
-  </div>
-</section>
+
 
 
 <!-- ========================= §4b BUILT TO BE PUT DOWN (Justin, 2026-09-16) =========================
@@ -871,35 +840,7 @@
      Plain columns + hairline rows (07: lists are never cards). No crossed-out glyphs (04: nothing
      crossed-out). Every line traces to Justin's own copy on the July page or the Q&A. Approved by Justin 2026-09-16.
 ===================================================================================================== -->
-<section class="ap-sec" id="built-to-put-down">
-  <div class="ap-page">
-    <h2>Built to help you need it less</h2>
-    <p>
-      I designed the Stuck Not Broken app to make itself unnecessary. If it's working, you need it less
-      over time, not more. There are zero addictive elements. The app treats you like an adult who is
-      serious about your emotional health.
-    </p>
-    <div class="snb-fit ap-fit">
-      <div>
-        <h3>What you won't find</h3>
-        <ul>
-          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Streak counters or badges</span></li>
-          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Treasure chests, costumes, or micro-transactions</span></li>
-          <li><svg class="snb-dash" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5.5 10h9"/></svg><span>Your data for sale</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>What you will find</h3>
-        <ul>
-          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>A tool you use when you want or need to</span></li>
-          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>Every practice written by me</span></li>
-          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>One clear price, and cancel any time from settings</span></li>
-          <li><svg class="snb-tick" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" aria-hidden="true"><path d="M4 10.6c1.3 1.1 2.4 2.4 3.3 3.8C9.2 9.9 12.2 6.6 16.2 4.3"/></svg><span>Your identifiable data, deletable any time</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 
 <!-- ========================= §6 Q&A (answers = Justin's verbatim copy, 2026-07-15) ========================= -->
@@ -909,19 +850,23 @@
     <div class="ap-qa">
       <details class="ap-q">
         <summary><span class="ap-qn">01</span><h3>What data is stored?</h3></summary>
-        <div class="ap-a"><p>The app retains data based on things like check-ins, practices, and settings. Summaries are not stored, only raw data. This ensures the app works to customize and improve your experience as much as possible.</p></div>
+        <div class="ap-a"><p>Your check-ins, practices, and settings. I store the raw answers, not summaries about you. That's what lets the practices fit you better over time.</p></div>
       </details>
       <details class="ap-q">
         <summary><span class="ap-qn">02</span><h3>Who can read my data?</h3></summary>
-        <div class="ap-a"><p>Technically, I can access the app's data at any time as the owner and administrator of the app. But in general, I won't. The data in the app is stored along with your sign in information. But I also have a mirror of the data that strips away anything identifiable. When I look at data (to make sure the app is working and results are trending positively), I look at the de-identified data. Your data is never released and never sold.</p></div>
+        <div class="ap-a"><p>As the owner, I technically can. In practice, I look only at a copy with anything identifying removed, to check that the tool works and helps. Your data is never sold or shared.</p></div>
       </details>
       <details class="ap-q">
         <summary><span class="ap-qn">03</span><h3>Can I delete my data?</h3></summary>
         <div class="ap-a"><p>Yes, you can delete your identifiable data any time you want, from your settings in the app. When you delete your data or your account, the mirrored de-identified data remains, which helps me improve the app further.</p></div>
       </details>
       <details class="ap-q">
-        <summary><span class="ap-qn">04</span><h3>Is the app finished?</h3></summary>
-        <div class="ap-a"><p>It's finished and ready for you! It's in its early stages with major plans for the future.</p></div>
+        <summary><span class="ap-qn">04</span><h3>Is it finished?</h3></summary>
+        <div class="ap-a"><p>Yes. I'm the sole owner and controller, and I consider Stuck Not Broken a constant work in progress. Your feedback is vital and always welcome.</p></div>
+      </details>
+      <details class="ap-q">
+        <summary><span class="ap-qn">05</span><h3>Is this therapy?</h3></summary>
+        <div class="ap-a"><p>No. It's a self-regulation tool, not a replacement for therapy or crisis care. It's a great supplement to therapy. If you're in crisis, call or text 988 in the US.</p></div>
       </details>
     </div>
     <p class="ap-legal-links" style="margin-top:32px"><a href="https://www.stucknotbroken.com/app-support">App support</a> &middot; <a href="https://www.stucknotbroken.com/app-privacy">App privacy policy</a> &middot; <a href="https://www.stucknotbroken.com/app-terms">App terms of use</a></p>
@@ -932,8 +877,9 @@
 <!-- ========================= §7 FINAL CTA: same words, repeat, don't escalate ========================= -->
 <section class="ap-sec ap-closer snb-band">
   <div class="ap-page">
+    <h2>Try a practice free.</h2>
     <p><a class="ap-cta" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page" data-cta="footer" data-ga-cta="door_app" data-ga-placement="footer">Do a practice now</a></p>
-    <p class="ap-sub"><span>No account. No card.</span></p>
+    <p class="ap-sub"><span>No account or card needed.</span></p>
   </div>
 </section>
 
