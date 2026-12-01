@@ -319,6 +319,7 @@
   }
   .ap-face figcaption{margin-top:var(--space-snug); font-size:15px; line-height:24px; color:var(--tertiary-label); text-align:center}
   .ap-root .ap-split figure img{max-width:300px}
+  .ap-root .ap-split figure.ap-face img{max-width:none}
   /* the ONLY two image treatments on the page (Justin, 2026-07-14): a WHOLE phone (rounded all
      round) or a SHELF CUT — whole bezel at top, clean straight bottom, no rounded bottom corners
      (precedent: Apple's Pillow success-story page). No other crops, ever. */
@@ -396,7 +397,7 @@
   /* Q&A accordion — canonical details/summary pattern (matches Books /books). "+" rotates to "×";
      single-open via JS (WAAPI height+opacity); native <details> toggle is the no-JS/reduced-motion
      fallback. */
-  .ap-qa{ margin:var(--space-block) 0 0; max-width:var(--cols8); border-top:1px solid var(--hairline) }
+  .ap-qa{ margin:var(--space-block) 0 0; max-width:none; border-top:1px solid var(--hairline) }
   .ap-q{ border-bottom:1px solid var(--hairline) }
   .ap-q summary{
     display:grid; grid-template-columns:3ch minmax(0,1fr) auto; gap:var(--sp-4) var(--sp-5);
@@ -773,7 +774,7 @@
           <li>A short daily reflection</li>
           <li>Mindful Moment, a live practice with me</li>
         </ul>
-        <a class="ap-cta ap-cta--ghost" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page-free" data-cta="plan-free" data-ga-cta="door_app" data-ga-placement="pricing_free">Do a practice now</a>
+        <a class="ap-cta ap-cta--ghost" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page-free" data-cta="plan-free" data-ga-cta="door_app" data-ga-placement="pricing_free">Start free · $0</a>
       </div>
 
       <div class="ap-plan ap-plan--featured" id="plan-self">
@@ -819,7 +820,7 @@
 
         <p class="ap-policy">Renews automatically. Cancel any time from settings. No refunds or pauses.</p>
         <a class="ap-cta ap-cta--ghost" data-cta="plan-coreg" data-ga-cta="door_app" data-ga-placement="pricing_coreg"
-           href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg">Join Co-Regulator</a>
+           href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg">Subscribe · $24/mo</a>
       </div>
     </div>
 
