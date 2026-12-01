@@ -429,7 +429,14 @@
     .ap-q summary::after{ transition:none }
     .ap-q[open] summary::after{ transform:none; content:"\2212" }
   }
-  .ap-oneliner{margin:var(--sp-6) 0 0; font-size:19px; color:var(--label);
+  .ap-root .ap-voices-h{margin:var(--sp-8) 0 0}
+.ap-voices{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--sp-6) var(--gap); margin:var(--space-group) 0 0}
+@media (max-width:719.98px){ .ap-voices{grid-template-columns:1fr} }
+.ap-root figure.ap-voice{margin:0; padding-left:var(--space-group); border-left:2px solid var(--hairline)}
+.ap-voice blockquote{margin:0}
+.ap-voice blockquote p{font-size:18px; line-height:28px; color:var(--label); margin:0; max-width:none}
+.ap-voice figcaption{margin-top:var(--space-snug); font-size:15px; line-height:20px; color:var(--tertiary-label)}
+.ap-oneliner{margin:var(--sp-6) 0 0; font-size:19px; color:var(--label);
     max-width:var(--measure); text-align:center}
   .ap-terms{margin:var(--sp-5) 0 0; max-width:var(--measure); font-size:15px; color:var(--tertiary-label)}
   .ap-terms p{margin:0; max-width:none}
@@ -602,8 +609,8 @@
       An emotional regulation tool for people who are serious about their self-development. It's designed to help you need it less.
     </p>
 
-    <p class="ap-hero-ctas"><a class="ap-cta" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page" data-cta="hero" data-ga-cta="door_app" data-ga-placement="hero">Start free</a>
-      <a class="ap-cta ap-cta--ghost" href="#whats-free" data-cta="hero-pricing">See pricing</a></p>
+    <p class="ap-hero-ctas"><a class="ap-cta" href="https://app.stucknotbroken.com/?start=practice&amp;src=app-page" data-cta="hero" data-ga-cta="door_app" data-ga-placement="hero">Try a free practice</a></p>
+    <p class="ap-sub">No account or card needed. Paid plans start at $12 a month.</p>
   </div>
 </header>
 
@@ -646,7 +653,7 @@
       <li>
         <p class="ap-stepn"><span class="ap-n">2</span></p>
         <h3>Practice</h3>
-        <p>Follow Justin's guided practice based on your current skill level.</p>
+        <p>Follow Justin's guided practice based on your current skill level. It's the same method he teaches live and uses with clients.</p>
         <figure>
           <img src="https://justinlmft.github.io/snb-website/img/app/2026-11/practice.webp" width="620" height="1342" loading="lazy" decoding="async"
                alt="During a practice: a breathing circle on a field of small heart, bolt and x shapes.">
@@ -709,19 +716,6 @@
   </div>
 </section>
 
-<section class="ap-sec" id="voices">
-  <div class="ap-page">
-    <div class="ap-split ap-split-method">
-      <div>
-        <h2>Guided by me.</h2>
-        <p>I write every practice and record it in my voice. (Paid plans have an optional AI voice.)</p>
-        <p>It's the same method I teach in my live sessions and use with clients one-on-one.</p>
-      </div>
-      <figure class="ap-face"><img src="https://justinlmft.github.io/snb-website/img/justin-author.webp" alt="Justin Sunseri, who writes the practices." width="640" height="640" loading="lazy" decoding="async"><figcaption>Justin Sunseri</figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <section class="ap-sec" id="does-it-work">
   <div class="ap-page">
     <h2>But does it work?</h2>
@@ -753,6 +747,25 @@
       Self-Regulation Simplified groups, people also reported a 49% rise in confidence in their own regulation.
       <a href="https://www.stucknotbroken.com/self-regulation-simplified" data-ga-cta="efficacy_numbers">See the numbers.</a>
     </p>
+    <h3 class="ap-voices-h">In members&rsquo; words</h3>
+    <div class="ap-voices">
+      <figure class="ap-voice">
+        <blockquote><p>&ldquo;It's wonderful the way it links my interior experience to a state. I subscribed and added it to my home screen on my android. Nicely done!&rdquo;</p></blockquote>
+        <figcaption>A member, on the app</figcaption>
+      </figure>
+      <figure class="ap-voice">
+        <blockquote><p>&ldquo;I haven't experienced any 'magic bullet' moments or 'one-and-done' sessions, just a steady week-by-week improvement&hellip; and, most noticeably, a much quicker return to calm after upset.&rdquo;</p></blockquote>
+        <figcaption>A member, on regular practice</figcaption>
+      </figure>
+      <figure class="ap-voice">
+        <blockquote><p>&ldquo;What I value most about the live sessions is that they help me turn nervous system knowledge into daily life&hellip; I usually leave feeling more settled, more connected to myself, and more available for the people I care about.&rdquo;</p></blockquote>
+        <figcaption>M., Nervous System Coach, on the live sessions</figcaption>
+      </figure>
+      <figure class="ap-voice">
+        <blockquote><p>&ldquo;I found the sign-up process and community a very safe space, which is strangely unusual in the trauma recovery world.&rdquo;</p></blockquote>
+        <figcaption>A former member, on the community</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
