@@ -127,6 +127,9 @@
   .bk-root .bk-mrow b{font-size:11px;font-weight:500;line-height:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
   .bk-root .bk-mrow b{grid-column:span 3}
   .bk-root .bk-mrow span{grid-column:span 6;font-size:15px;line-height:24px;color:var(--ink)}
+  .bk-root .bk-quote{border-left:3px solid var(--amber);padding:4px 0 4px 20px;margin:24px 0 0;font-size:18px;line-height:28px;color:var(--ink-80);max-width:var(--measure)}
+  .bk-root .bk-quote p{margin:0;max-width:none}
+  .bk-root .bk-quote .bk-attr{margin-top:8px;font-style:normal;font-size:14px;line-height:20px;color:var(--muted)}
   .bk-root .bk-closing p{font-style:italic;font-size:18px;line-height:28px;color:var(--ink-80);max-width:600px}
   @media (max-width:719.98px){
     .bk-root .bk-herogrid>:first-child,.bk-root .bk-herogrid>.bk-heroCovers,.bk-root .bk-bookgrid>:first-child,.bk-root .bk-bookgrid>.bk-cover,
@@ -159,47 +162,43 @@
     <div class="bk-herogrid">
       <div>
         <h1>The Stuck Not Broken books.</h1>
-        <p class="snb-lede" style="margin-top:var(--space-group)">Three books that take you through Polyvagal Theory and what to do with it. Book 1 explains what's happening in your nervous system. Book 2 helps you build real safety in your body. Book 3 takes you into your stuck defensive states and back out.</p>
-        <div class="bk-sig">Justin</div>
+        <p class="snb-lede" style="margin-top:var(--space-group)">Three books on Polyvagal Theory and what to do with it, in plain language. Book 1 explains your nervous system. Book 2 helps you build safety in your body. Book 3 teaches you how to get unstuck.</p>
+        <p style="margin-top:var(--space-group)"><a class="snb-btn" href="#bk-book-1">Start with Book 1</a></p>
+        <p class="snb-fine">$10 each as a PDF or on Kindle, $20 in softcover. All three for $30.</p>
       </div>
       <div class="bk-heroCovers" aria-hidden="true">
-        <img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRE9yREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--72113ae76d9fe3e8d2d18b53ff3f7c3b79b8fde6/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--7b88afbd5e288465610dd18b3dd46eee1e00dec4/SNB1%20Cover%20Front.jpg" alt="">
-        <img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQjJxREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f1d57c92c2abf50317282aa7aeb7ebab77402814/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--7b88afbd5e288465610dd18b3dd46eee1e00dec4/SNB2%20Cover%20Front%20Final.jpg" alt="">
-        <img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTXlwREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6b1a2db69c66c3b6a1825bfb230e61a01d0e6e5f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFJNEJEQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--a9f899a0c764220ba5650fc8daea690765ef2c6f/SNB3%20Cover%20Front.jpg" alt="">
+        <img src="https://justinlmft.github.io/snb-website/img/books/book-1-cover.jpg" alt="">
+        <img src="https://justinlmft.github.io/snb-website/img/books/book-2-cover.jpg" alt="">
+        <img src="https://justinlmft.github.io/snb-website/img/books/book-3-cover.jpg" alt="">
       </div>
     </div>
-    <div class="snb-doors">
-      <a class="snb-door snb-door--jump" href="#bk-book-1">
-        <div class="snb-door-t">Start with Book 1</div>
-        <p>Read what's inside each book, in order.</p>
-      </a>
-      <a class="snb-door snb-door--jump" href="#bk-set">
-        <div class="snb-door-t">Get all three</div>
-        <p>The complete set in PDF, Kindle, or softcover.</p>
-      </a>
-    </div>
+  </div>
+</section>
+<!-- AFTER A WEBSITE PDF PURCHASE (filled by the script at the end; Stripe returns here with ?bought=) -->
+<section id="bk-bought" hidden>
+  <div class="bk-page snb-page">
+    <h2 id="bk-bought-h">Thank you.</h2>
+    <p class="bk-stagelede" id="bk-bought-p"></p>
+    <div id="bk-bought-dl"></div>
   </div>
 </section>
 <!-- READ THEM IN ORDER -->
 <section>
   <div class="bk-page snb-page">
-    <h2>Read them in order</h2>
-    <p class="bk-stagelede">Each book stands on its own, but they're written as a progression. Book 3 leans on the safety you practice in Book 2, and Book 2 leans on the theory from Book 1. They're written for anyone, not just clinicians, so there's no jargon to get past.</p>
+    <h2>Read them in order.</h2>
+    <p class="bk-stagelede">Each book stands on its own, but together they build on each other. They're written for anyone, not just clinicians, so there's no jargon to get past.</p>
     <div class="bk-steps">
       <div class="bk-step">
-        <div class="bk-stagenum bk-sky">Step 01 &middot; Book 1</div>
-        <h3>Understand</h3>
+        <h3>Understand <small>(Book 1)</small></h3>
         <p>The science of your nervous system in plain language: why you feel and react the way you do.</p>
       </div>
       <div class="bk-step">
-        <div class="bk-stagenum bk-leaf">Step 02 &middot; Book 2</div>
-        <h3>Build safety</h3>
-        <p>The theory turned into practice, with step-by-step exercises that build felt safety in your body.</p>
+        <h3>Build safety <small>(Book 2)</small></h3>
+        <p>Step-by-step exercises that build a felt sense of safety in your body.</p>
       </div>
       <div class="bk-step">
-        <div class="bk-stagenum bk-amber">Step 03 &middot; Book 3</div>
-        <h3>Get unstuck</h3>
-        <p>How to meet your stuck defensive states with curiosity instead of fear, at a pace your body can handle.</p>
+        <h3>Get unstuck <small>(Book 3)</small></h3>
+        <p>How to meet your stuck states with curiosity instead of fear, at a pace your body can handle.</p>
       </div>
     </div>
   </div>
@@ -207,11 +206,10 @@
 <!-- BOOK 1 -->
 <section class="bk-sky" id="bk-book-1">
   <div class="bk-page snb-page">
-    <div class="bk-stagenum bk-sky">Book 01 &middot; Theory</div>
     <h2>Trauma & the Polyvagal Paradigm</h2>
     <div class="bk-bookgrid">
       <div>
-        <p class="bk-stagelede">This is the starting point. It explains the science of your nervous system in language anyone can read, so you can understand why you feel and behave the way you do. That understanding alone eases a lot of self-judgment, blame, and shame.</p>
+        <p class="bk-stagelede">The starting point. It explains your nervous system in plain language, so you understand why you feel and act the way you do. That alone eases a lot of self-judgment, blame, and shame.</p>
         <div class="bk-inside-h">What's inside</div>
         <ul class="bk-inside">
           <li>What Polyvagal Theory is and why it changes how you understand recovery.</li>
@@ -220,9 +218,9 @@
         </ul>
         <div class="bk-rows" style="--k-accent:var(--sky-ink)">
           <div class="bk-row">
-            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, sent by email</p></div></div>
+            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, also sent by email</p></div></div>
             <div class="bk-price">$10</div>
-            <div class="bk-go"><a href="https://www.stucknotbroken.com/checkout/snb1-pdf">Get <span class="bk-arr">&rarr;</span></a></div>
+            <div class="bk-go"><a href="#bk-buy" data-bkweb="b1">Get <span class="bk-arr">&rarr;</span></a></div>
           </div>
           <div class="bk-row">
             <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><div><h3>Kindle</h3><p class="bk-desc">Ebook on Amazon</p></div></div>
@@ -236,18 +234,17 @@
           </div>
         </div>
       </div>
-      <div class="bk-cover"><img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRE9yREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--72113ae76d9fe3e8d2d18b53ff3f7c3b79b8fde6/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--7b88afbd5e288465610dd18b3dd46eee1e00dec4/SNB1%20Cover%20Front.jpg" alt="Trauma & the Polyvagal Paradigm book cover"></div>
+      <div class="bk-cover"><img src="https://justinlmft.github.io/snb-website/img/books/book-1-cover.jpg" alt="Trauma & the Polyvagal Paradigm book cover"></div>
     </div>
   </div>
 </section>
 <!-- BOOK 2 -->
 <section class="bk-leaf" id="bk-book-2">
   <div class="bk-page snb-page">
-    <div class="bk-stagenum bk-leaf">Book 02 &middot; Practice</div>
     <h2>Building Safety</h2>
     <div class="bk-bookgrid">
       <div>
-        <p class="bk-stagelede">Book 2 moves from knowing into doing. It's hands-on practice for building real safety in your body and your day, with step-by-step exercises you can use to regulate your nervous system and build resilience over time.</p>
+        <p class="bk-stagelede">From knowing to doing. Step-by-step exercises to build real safety in your body and your day, and resilience over time.</p>
         <div class="bk-inside-h">What's inside</div>
         <ul class="bk-inside">
           <li>Six safety-anchor pathways you can customize to your own body.</li>
@@ -256,9 +253,9 @@
         </ul>
         <div class="bk-rows" style="--k-accent:var(--leaf)">
           <div class="bk-row">
-            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, sent by email</p></div></div>
+            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, also sent by email</p></div></div>
             <div class="bk-price">$10</div>
-            <div class="bk-go"><a href="https://www.stucknotbroken.com/checkout/snb2-pdf">Get <span class="bk-arr">&rarr;</span></a></div>
+            <div class="bk-go"><a href="#bk-buy" data-bkweb="b2">Get <span class="bk-arr">&rarr;</span></a></div>
           </div>
           <div class="bk-row">
             <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><div><h3>Kindle</h3><p class="bk-desc">Ebook on Amazon</p></div></div>
@@ -272,18 +269,17 @@
           </div>
         </div>
       </div>
-      <div class="bk-cover"><img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQjJxREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f1d57c92c2abf50317282aa7aeb7ebab77402814/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2Q25OaGRtVnlld1k2Q25OMGNtbHdWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--7b88afbd5e288465610dd18b3dd46eee1e00dec4/SNB2%20Cover%20Front%20Final.jpg" alt="Building Safety book cover"></div>
+      <div class="bk-cover"><img src="https://justinlmft.github.io/snb-website/img/books/book-2-cover.jpg" alt="Building Safety book cover"></div>
     </div>
   </div>
 </section>
 <!-- BOOK 3 -->
 <section class="bk-amber" id="bk-book-3">
   <div class="bk-page snb-page">
-    <div class="bk-stagenum bk-amber">Book 03 &middot; Unstucking</div>
     <h2>Unstucking Defense</h2>
     <div class="bk-bookgrid">
       <div>
-        <p class="bk-stagelede">This is where the first two books lead. Book 3 shows you how to meet your stuck defensive states with curiosity instead of fear, and how to move through them at a pace your body can handle, without re-traumatizing yourself.</p>
+        <p class="bk-stagelede">How to meet your stuck states with curiosity instead of fear, and move through them at a pace your body can handle.</p>
         <div class="bk-inside-h">What's inside</div>
         <ul class="bk-inside">
           <li>A framework for meeting your inner world while staying anchored in safety.</li>
@@ -292,9 +288,9 @@
         </ul>
         <div class="bk-rows" style="--k-accent:var(--amber)">
           <div class="bk-row">
-            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, sent by email</p></div></div>
+            <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF</h3><p class="bk-desc">Instant download, also sent by email</p></div></div>
             <div class="bk-price">$10</div>
-            <div class="bk-go"><a href="https://www.stucknotbroken.com/checkout/snb3-pdf">Get <span class="bk-arr">&rarr;</span></a></div>
+            <div class="bk-go"><a href="#bk-buy" data-bkweb="b3">Get <span class="bk-arr">&rarr;</span></a></div>
           </div>
           <div class="bk-row">
             <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><div><h3>Kindle</h3><p class="bk-desc">Ebook on Amazon</p></div></div>
@@ -308,20 +304,38 @@
           </div>
         </div>
       </div>
-      <div class="bk-cover"><img src="https://app.circle.so/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTXlwREFvPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6b1a2db69c66c3b6a1825bfb230e61a01d0e6e5f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFJNEJEQTZDbk5oZG1WeWV3WTZDbk4wY21sd1ZBPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--a9f899a0c764220ba5650fc8daea690765ef2c6f/SNB3%20Cover%20Front.jpg" alt="Unstucking Defense book cover"></div>
+      <div class="bk-cover"><img src="https://justinlmft.github.io/snb-website/img/books/book-3-cover.jpg" alt="Unstucking Defense book cover"></div>
     </div>
+  </div>
+</section>
+<!-- WHAT READERS SAY (real Amazon reviews, verified purchases; also in VERIFIED-QUOTES-MASTER) -->
+<section>
+  <div class="bk-page snb-page">
+    <h2>What readers say</h2>
+    <blockquote class="bk-quote">
+      <p>&ldquo;We work through a moment but want transferable skills for the next big stressor and this book series delivers on that. These books and this info are gifts for life!&rdquo;</p>
+      <div class="bk-attr">Rosemary B., Amazon review</div>
+    </blockquote>
+    <blockquote class="bk-quote">
+      <p>&ldquo;I&rsquo;ve been stuck in shutdown for a couple of years and this is the first book I&rsquo;ve managed to read all the way through in a long time. I feel I am starting to thaw.&rdquo;</p>
+      <div class="bk-attr">Lindsey, Amazon review</div>
+    </blockquote>
+    <blockquote class="bk-quote">
+      <p>&ldquo;This book completes my collection. &hellip; I found Justin&rsquo;s website, and have been getting steady benefits from learning about my own responses to stress, and how I can start shifting into a more grounded and alive version of myself.&rdquo;</p>
+      <div class="bk-attr">Amazon review</div>
+    </blockquote>
   </div>
 </section>
 <!-- THE SET -->
 <section class="bk-plain" id="bk-set">
   <div class="bk-page snb-page">
     <h2>Get all three</h2>
-    <p class="bk-stagelede">If you've taken in the free content, sat with the ideas, and you're ready to go further, the set gives you the whole arc in order: the theory, the safety practice, and the unstucking skills.</p>
+    <p class="bk-stagelede">The whole arc in order: the theory, the safety practice, and the unstucking skills.</p>
     <div class="bk-rows">
       <div class="bk-row">
-        <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF, all three</h3><p class="bk-desc">Instant download, sent by email</p></div></div>
+        <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><div><h3>PDF, all three</h3><p class="bk-desc">Instant download, also sent by email</p></div></div>
         <div class="bk-price">$30</div>
-        <div class="bk-go"><a href="https://www.stucknotbroken.com/checkout/snb-pdf-set">Get <span class="bk-arr">&rarr;</span></a></div>
+        <div class="bk-go"><a href="#bk-buy" data-bkweb="bundle">Get <span class="bk-arr">&rarr;</span></a></div>
       </div>
       <div class="bk-row">
         <div class="snb-rowi"><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><div><h3>Kindle, all three</h3><p class="bk-desc">3-book series on Amazon</p></div></div>
@@ -383,8 +397,7 @@
 <!-- CLOSING -->
 <section class="bk-closing" style="padding:var(--space-sub) 0 var(--section)">
   <div class="bk-page snb-page">
-    <p>Thanks for reading this far. If you're not sure which book is yours, start with Book 1. And if you're not ready to buy anything yet, the podcast and blog are free and will stay that way.</p>
-    <p>If you'd rather practice this with other people than read about it alone, that's <a href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg">Co-Regulator</a> in the Stuck Not Broken app: live practice with me and a monthly Q&amp;A. $24 a month, cancel anytime.</p>
+    <p>Thanks for reading this far. If you're not sure which book is yours, start with Book 1.</p>
     <div class="bk-sig">Justin</div>
   </div>
 </section>
@@ -432,6 +445,31 @@
      Web Designer; edit there first, then re-propagate). Namespaced .snb-footer, drops
      into Circle embeds as-is. v2 DS: transparent bg (inherits host) + dark-mode token
      flip; crisis band shares the 3-column nav grid so every column lines up (Swiss grid). -->
+<script>
+/* Books: PDFs sold right here (Justin 2026-12-07: "they should be able to just buy it right there off the website
+   page"). Edge function book-pdf-web: checkout -> Stripe; Stripe returns to /books?bought=<session> -> deliver. */
+(function(){
+  var FN='https://piutnzwpbrydyipwaocl.supabase.co/functions/v1/book-pdf-web';
+  function call(b){ return fetch(FN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){ return r.json().then(function(d){ d._s=r.status; return d; }); }); }
+  document.querySelectorAll('[data-bkweb]').forEach(function(a){
+    a.addEventListener('click',function(e){ e.preventDefault(); if(a.dataset.busy) return; a.dataset.busy='1'; var t=a.innerHTML; a.textContent='One moment...';
+      call({action:'checkout',product:a.dataset.bkweb}).then(function(d){ if(d.url){ location.href=d.url; return; } throw 0; })
+      .catch(function(){ a.innerHTML=t; delete a.dataset.busy; var n=document.createElement('p'); n.className='bk-desc'; n.textContent="That didn't go through. Please try again."; a.parentNode.appendChild(n); }); });
+  });
+  var sid=new URLSearchParams(location.search).get('bought'); if(!sid) return;
+  var sec=document.getElementById('bk-bought'), h=document.getElementById('bk-bought-h'), p=document.getElementById('bk-bought-p'), dl=document.getElementById('bk-bought-dl');
+  if(!sec) return; sec.hidden=false; p.textContent='Getting your PDF ready...';
+  try{ sec.scrollIntoView({block:'start'}); }catch(e){}
+  var tries=0;
+  (function go(){ call({action:'deliver',session_id:sid}).then(function(d){
+    if(d._s===402 && tries++<6){ setTimeout(go,3000); return; }
+    if(!d.books){ h.textContent='Your payment is still going through.'; p.textContent='Your PDF link will arrive by email in a few minutes. Questions? Write to justin@stucknotbroken.com.'; return; }
+    h.textContent=d.books.length===1?'Thank you. Your PDF is ready.':'Thank you. Your PDFs are ready.';
+    p.textContent=(d.email?'We also emailed '+(d.books.length===1?'the link':'the links')+' to '+d.email+'. ':'')+'The '+(d.books.length===1?'link keeps':'links keep')+' working, so you can download again any time.';
+    dl.innerHTML=''; d.books.forEach(function(b){ var a=document.createElement('a'); a.className='snb-btn'; a.href=b.url; a.textContent='Download '+b.name; a.style.margin='0 12px 12px 0'; dl.appendChild(a); });
+  }).catch(function(){ if(tries++<6) setTimeout(go,3000); }); })();
+})();
+</script>
 <div data-snb-include="footer">
 <!-- ============================================================================
   STANDARD FOOTER v2 -- SOURCE OF TRUTH (owned by Web Designer)
