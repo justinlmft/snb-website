@@ -29,14 +29,19 @@
   .st-root ul.st-list li{position:relative;padding-left:32px;font-size:17px;line-height:24px;color:var(--ink-80);margin-bottom:var(--space-snug)}
   .st-root ul.st-list li::before{content:"\2713";position:absolute;left:0;top:0;font-weight:500;color:var(--amber)}
   /* resource rows (WEB-FORMAT reference list: kind label + link text + arrow) */
-  .st-root .st-rows{list-style:none;margin-top:var(--space-group);max-width:640px}
-  .st-root .st-rows li{padding:var(--space-snug) 0}
   .st-root .st-kind{font-size:12px;font-weight:500;line-height:16px;letter-spacing:.15em;text-transform:uppercase;color:var(--sky-ink)}
-  .st-root .st-rows a{font-size:17px;line-height:24px;font-weight:500;display:inline-block;min-height:24px}
-  .st-root .st-rows a::after{content:" \2192";color:var(--sky)}
-  .st-root .st-two{display:grid;gap:var(--space-block) var(--gap)}
-  @media (min-width:720px){ .st-root .st-two{grid-template-columns:1fr 1fr;align-items:start} }
   .st-root .st-closing{padding-bottom:var(--space-sub)}
+  .st-root .st-quote{border-left:3px solid var(--amber);padding:var(--sp-1) 0 var(--sp-1) var(--space-group);margin:var(--space-block) 0 0;font-size:18px;line-height:28px;color:var(--ink-80);max-width:640px;font-style:italic}
+  .st-root .st-quote p{margin:0;max-width:none}
+  .st-root .st-attr{margin-top:var(--space-snug);font-size:14px;line-height:20px;font-style:normal;color:var(--muted)}
+  .st-root .st-qa{margin-top:var(--space-group);max-width:var(--measure)}
+  .st-root .st-qa h3{font-size:17px;line-height:24px;font-weight:500;color:var(--ink);margin:0}
+  .st-root .st-qa p{margin:var(--space-snug) 0 0}
+  .st-root .st-byline{display:flex;align-items:center;gap:var(--space-snug);margin-top:var(--space-group)}
+  .st-root .st-avatar{flex:none;width:56px;height:56px;border-radius:999px;object-fit:cover;display:block;border:1px solid var(--separator)}
+  .st-root .st-bn{font-size:15px;line-height:20px}
+  .st-root .st-bn b{font-weight:500;color:var(--ink);display:block}
+  .st-root .st-bn span{color:var(--muted)}
 </style>
 <div class="st-root snb-live" style="--k-accent:var(--amber)">
 <!-- HERO -->
@@ -44,14 +49,11 @@
   <div class="snb-page">
     <div class="st-hero">
       <div class="st-hero-copy">
-        <div class="snb-eyebrow amber">Therapist &middot; Stockton, CA</div>
-        <h1>Hi, I'm Justin Sunseri</h1>
-        <p class="st-cred">Licensed Marriage &amp; Family Therapist #99147</p>
-        <p class="snb-lede">I'm a licensed marriage and family therapist specializing in trauma recovery.</p>
-        <p>I work with individuals, couples, and families through private therapy and coaching, helping them understand their nervous system and move from stuck to free.</p>
+        <h1>Therapist in Stockton, CA.</h1>
+        <p class="snb-lede">I&rsquo;m Justin Sunseri, a licensed marriage and family therapist (#99147). I help adults, couples, and families with emotional regulation, boundaries, communication, and trauma recovery, using the Polyvagal Theory.</p>
         <div class="st-cta">
-          <a class="snb-btn" href="https://justinlmft.clientsecure.me/">Request a session</a>
-          <p class="snb-fine">In office or virtual, $150 a session.</p>
+          <a class="snb-btn" href="https://justinlmft.clientsecure.me/">Book a free 15-minute consult</a>
+          <p class="snb-fine">In my Stockton office or by telehealth anywhere in California. $150 a session.</p>
         </div>
       </div>
       <figure class="st-photo">
@@ -64,41 +66,61 @@
 <!-- SERVICES -->
 <section id="services">
   <div class="snb-page">
-    <h2>Direct services</h2>
-    <p>All services are in office or virtual, at $150 a session.</p>
+    <h2>What I offer.</h2>
     <ul class="snb-irows">
-      <li><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c.8-3.4 3.6-5.5 7-5.5s6.2 2.1 7 5.5"/></svg><span>One-on-one therapy or coaching</span></li>
+      <li><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c.8-3.4 3.6-5.5 7-5.5s6.2 2.1 7 5.5"/></svg><span>Individual therapy for adults</span></li>
       <li><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M16 13.2c2.4-.1 4.2 1.6 4.6 4.3"/></svg><span>Couples therapy</span></li>
       <li><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M4 11 12 4.5l8 6.5"/><path d="M6 9.5v10h12v-10M10 19.5v-5h4v5"/></svg><span>Family therapy</span></li>
+      <li><svg class="snb-ico-l" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3"/></svg><span><a href="https://www.stucknotbroken.com/coaching">Coaching</a>, open to anyone, in California or anywhere else</span></li>
     </ul>
-    <p>More about how I work: <a href="https://www.stucknotbroken.com/therapy">therapy with Justin</a>.</p>
+    <p>$150 a session, about 50 minutes. Insurance not accepted, but I can give you a superbill. The first step is a free 15-minute consult.</p>
   </div>
 </section>
-
-<!-- RESOURCES beside CONNECT (2-up) -->
-<section class="snb-band st-closing" id="more">
+<section id="location">
   <div class="snb-page">
-    <div class="st-two">
-      <div>
-        <h2>Free resources</h2>
-        <ul class="st-rows">
-          <li><a href="https://stuck-not-broken.captivate.fm/" target="_blank" rel="noopener"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5M9 20.5h6"/></svg><span class="snb-vh">Listen: </span>The Stuck Not Broken podcast</a></li>
-          <li><a href="https://www.stucknotbroken.com/c/blog"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M6.5 3.5h7.5l4 4v13h-11.5z"/><path d="M14 3.5v4h4M9.5 12h5M9.5 15.5h5"/></svg><span class="snb-vh">Read: </span>The blog</a></li>
-          <li><a href="https://www.stucknotbroken.com/"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5s1.1-6.1 3.4-8.5z"/></svg><span class="snb-vh">Explore: </span>Stuck Not Broken</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Let's connect</h2>
-        <ul class="st-rows">
-          <li><a href="mailto:justin@stucknotbroken.com"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 16h-8l-4.5 3.5V16H5a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 5 5z"/></svg><span class="snb-vh">Email: </span>justin@stucknotbroken.com</a></li>
-          <li><a href="https://www.youtube.com/@JustinLMFT" target="_blank" rel="noopener"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg><span class="snb-vh">Watch: </span>YouTube</a></li>
-          <li><a href="https://www.instagram.com/justinlmft/" target="_blank" rel="noopener"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><span class="snb-vh">Follow: </span>Instagram</a></li>
-          <li><a href="https://www.threads.com/@justinlmft" target="_blank" rel="noopener"><svg class="snb-ico-l snb-ico-s snb-ico-in" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><span class="snb-vh">Follow: </span>Threads</a></li>
-        </ul>
-      </div>
+    <h2>Where I see clients.</h2>
+    <p><b>924 N Yosemite St, Stockton, CA 95203</b>, at the front of the Catalyst Studio. <a href="https://www.google.com/maps/search/?api=1&amp;query=924+N+Yosemite+St%2C+Stockton%2C+CA+95203" target="_blank" rel="noopener">Open in Google Maps</a>.</p>
+    <p>I also see clients by telehealth anywhere in California. Many of them live in Lodi, Manteca, Tracy, Lathrop, and Modesto.</p>
+  </div>
+</section>
+<section id="how">
+  <div class="snb-page">
+    <h2>How I work.</h2>
+    <ul class="snb-checks">
+      <li><span>Simple body-based skills you can learn and use between sessions.</span></li>
+      <li><span>No psychobabble, no labels, and no pressure to retell your trauma.</span></li>
+      <li><span>Homework made for you, so you keep making progress between sessions.</span></li>
+    </ul>
+    <blockquote class="st-quote">
+      <p>&ldquo;The skills you taught me on how to ground myself in safety have really helped me and I do not get worked up or feel anywhere near as anxious as I used to.&rdquo;</p>
+      <div class="st-attr">A therapy client</div>
+    </blockquote>
+    <p style="margin-top:var(--space-group)">More about <a href="https://www.stucknotbroken.com/therapy">therapy with me</a>.</p>
+  </div>
+</section>
+<section id="faq">
+  <div class="snb-page">
+    <h2>Questions.</h2>
+      <div class="st-qa"><h3>Do you take insurance?</h3><p>No. I can give you a superbill to send to your insurance for possible out-of-network reimbursement.</p></div>
+      <div class="st-qa"><h3>How much does a session cost?</h3><p>$150 for about 50 minutes.</p></div>
+      <div class="st-qa"><h3>Do you offer telehealth?</h3><p>Yes, therapy by video anywhere in California. Coaching by video is open to anyone, anywhere.</p></div>
+      <div class="st-qa"><h3>Where is your office?</h3><p>924 N Yosemite St in Stockton, at the front of the Catalyst Studio.</p></div>
+      <div class="st-qa"><h3>Who do you work with?</h3><p>Adults, couples, and families, with emotional regulation, boundaries, communication, and trauma recovery.</p></div>
+      <div class="st-qa"><h3>How do I start?</h3><p>Book a free 15-minute consult. No payment method needed and no pressure.</p></div>
+  </div>
+</section>
+<section class="st-closing snb-band">
+  <div class="snb-page">
+    <h2>Not sure? That&rsquo;s okay.</h2>
+    <p>Book a free 15-minute consult and ask me anything. No pressure, and no payment method needed.</p>
+    <div class="st-cta"><a class="snb-btn" href="https://justinlmft.clientsecure.me/">Book a free 15-minute consult</a></div>
+    <div class="st-byline">
+      <img class="st-avatar" src="https://justinlmft.github.io/snb-website/img/justin-avatar.webp" alt="" width="128" height="128" loading="lazy">
+      <div class="st-bn"><b>Justin Sunseri</b><span>Licensed Marriage &amp; Family Therapist #99147</span></div>
     </div>
   </div>
 </section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Psychotherapist", "@id": "https://www.stucknotbroken.com/stockton-therapist-justin-sunseri#practice", "name": "Justin Sunseri, LMFT", "url": "https://www.stucknotbroken.com/stockton-therapist-justin-sunseri", "image": "https://justinlmft.github.io/snb-website/img/justin-author.webp", "email": "justin@stucknotbroken.com", "priceRange": "$150 per session", "address": {"@type": "PostalAddress", "streetAddress": "924 N Yosemite St", "addressLocality": "Stockton", "addressRegion": "CA", "postalCode": "95203", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Stockton"}, {"@type": "City", "name": "Lodi"}, {"@type": "City", "name": "Manteca"}, {"@type": "City", "name": "Tracy"}, {"@type": "City", "name": "Lathrop"}, {"@type": "City", "name": "Modesto"}, {"@type": "State", "name": "California"}], "founder": {"@type": "Person", "name": "Justin Sunseri", "jobTitle": "Licensed Marriage and Family Therapist", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "California LMFT #99147"}}, "knowsAbout": ["Emotional regulation", "Boundaries", "Communication", "Trauma recovery", "Polyvagal Theory", "Couples therapy", "Family therapy"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you take insurance?", "acceptedAnswer": {"@type": "Answer", "text": "No. I can give you a superbill to send to your insurance for possible out-of-network reimbursement."}}, {"@type": "Question", "name": "How much does a session cost?", "acceptedAnswer": {"@type": "Answer", "text": "$150 for about 50 minutes."}}, {"@type": "Question", "name": "Do you offer telehealth?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, therapy by video anywhere in California. Coaching by video is open to anyone, anywhere."}}, {"@type": "Question", "name": "Where is your office?", "acceptedAnswer": {"@type": "Answer", "text": "924 N Yosemite St in Stockton, at the front of the Catalyst Studio."}}, {"@type": "Question", "name": "Who do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "Adults, couples, and families, with emotional regulation, boundaries, communication, and trauma recovery."}}, {"@type": "Question", "name": "How do I start?", "acceptedAnswer": {"@type": "Answer", "text": "Book a free 15-minute consult. No payment method needed and no pressure."}}]}]}</script>
 </div>
 <!-- STANDARD FOOTER v2 (source of truth: STANDARD-FOOTER.html -- edit there, re-propagate) -->
 <div data-snb-include="footer">
