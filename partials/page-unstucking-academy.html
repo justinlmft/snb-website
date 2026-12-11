@@ -21,22 +21,87 @@
   .ua-root .ua-list{margin:var(--space-snug) 0 0;padding-left:20px}
   .ua-root .ua-list li{margin-top:8px}
   .ua-root .ua-cta{margin-top:var(--space-group)}
+  .ua-root .ua-plans{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap,24px);margin-top:var(--space-group)}
+  .ua-root .ua-plan{border-top:1px solid currentColor;padding-top:var(--space-snug,16px);display:flex;flex-direction:column}
+  .ua-root .ua-plan .ua-cta{margin-top:auto;padding-top:var(--space-group)}
+  .ua-root .ua-price{font-weight:600;margin:4px 0 8px}
+  @media (max-width:720px){.ua-root .ua-plans{grid-template-columns:1fr}}
+  .ua-root .ua-quotes{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap,24px);margin-top:var(--space-group)}
+  .ua-root .ua-quote{margin:0;border-left:2px solid var(--k-accent);padding-left:16px}
+  .ua-root .ua-quote p{margin:0}
+  .ua-root .ua-quote cite{display:block;margin-top:8px;font-style:normal;font-size:.9em;opacity:.75}
+  @media (max-width:720px){.ua-root .ua-quotes{grid-template-columns:1fr}}
+  .ua-root .ua-qa{margin-top:var(--space-snug,16px)}
+  .ua-root .ua-qa h3{margin:0 0 4px}
+  .ua-root .ua-qa p{margin:0}
 </style>
 <div class="ua-root snb-live" style="--k-accent:var(--amber)">
 <section>
   <div class="snb-page">
-    <div class="snb-eyebrow amber">Co-Regulator</div>
-    <h1>The Unstucking Academy is now Co-Regulator in the app.</h1>
-    <p class="snb-lede">Everything you did with people in the Academy now happens in the Stuck Not Broken app, on any device.</p>
-    <ul class="ua-list">
-      <li>The full Unstucking Pathway, articles, the resources library and challenges.</li>
-      <li>Live practice with me: Capacity Builder, Mindful Reflection and a monthly Q&amp;A.</li>
-      <li>A discussion space.</li>
-    </ul>
-    <p>Co-Regulator is $24 a month or $240 a year, cancel anytime.</p>
-    <div class="ua-cta"><a class="snb-btn" href="https://app.stucknotbroken.com/?start=signup&amp;src=site-coreg" data-ga-cta="academy_coreg">Join Co-Regulator</a></div>
-    <p class="snb-fine">Already a member from Circle? Sign in to the app with the same email you use in Circle, and your access and credit carry over.</p>
-    <p class="snb-fine">On your own instead? <a href="https://app.stucknotbroken.com/?start=signup&amp;plan=monthly&amp;src=site">Self-Regulator</a> is $12 a month or $108 a year.</p>
+    <h1>Get unstuck, step by step.</h1>
+    <p class="snb-lede">The Unstucking Academy now lives in the Stuck Not Broken app. Work through the Unstucking Pathway at your own pace, or add live practice with me and a community doing the same work.</p>
+    <div class="ua-cta"><a class="snb-btn" href="#plans" data-ga-cta="academy_compare">Compare the plans</a></div>
+    <p class="snb-fine">From $12 a month. Cancel anytime.</p>
+  </div>
+</section>
+<section id="plans">
+  <div class="snb-page">
+    <h2>Pick your plan.</h2>
+    <div class="ua-plans">
+      <div class="ua-plan">
+        <h3>Self-Regulator</h3>
+        <p class="ua-price">$12 a month or $108 a year</p>
+        <p>For doing the work on your own.</p>
+        <ul class="ua-list">
+          <li>The full Unstucking Pathway, step by step</li>
+          <li>Every practice in the app</li>
+          <li>Personalized articles, challenges, and other media</li>
+        </ul>
+        <div class="ua-cta"><a class="snb-btn" href="https://app.stucknotbroken.com/?start=signup&amp;plan=monthly&amp;src=site-academy" data-ga-cta="academy_selfreg">Join Self-Regulator</a></div>
+      </div>
+      <div class="ua-plan">
+        <h3>Co-Regulator</h3>
+        <p class="ua-price">$24 a month or $240 a year</p>
+        <p>For doing the work with me and others.</p>
+        <ul class="ua-list">
+          <li>Everything in Self-Regulator</li>
+          <li>Live practice with me every week</li>
+          <li>A monthly Q&amp;A</li>
+          <li>A community doing the same work</li>
+        </ul>
+        <div class="ua-cta"><a class="snb-btn" href="https://app.stucknotbroken.com/?start=signup&amp;plan=monthly&amp;tier=co&amp;src=site-academy" data-ga-cta="academy_coreg">Join Co-Regulator</a></div>
+      </div>
+    </div>
+    <p class="snb-fine" style="margin-top:var(--space-group)">Already a member from Circle? Sign in to the app with the same email you use in Circle, and your access and credit carry over.</p>
+  </div>
+</section>
+<section id="words">
+  <div class="snb-page">
+    <h2>In members&rsquo; words.</h2>
+    <div class="ua-quotes">
+      <blockquote class="ua-quote"><p>&ldquo;This is a hopeful space where you&rsquo;ll find that healing doesn&rsquo;t need to be as complicated as we&rsquo;ve made it.&rdquo;</p><cite>A member</cite></blockquote>
+      <blockquote class="ua-quote"><p>&ldquo;The change is subtle. The change is cumulative. The more I attend, the more I see.&rdquo;</p><cite>A longtime live regular</cite></blockquote>
+      <blockquote class="ua-quote"><p>&ldquo;I often arrive carrying a full schedule, responsibilities, and a busy mind. I usually leave feeling more settled, more connected to myself, and more available for the people I care about.&rdquo;</p><cite>M., Nervous System Coach</cite></blockquote>
+      <blockquote class="ua-quote"><p>&ldquo;I haven&rsquo;t experienced any &lsquo;magic bullet&rsquo; moments&hellip; just a steady week-by-week improvement&hellip; and, most noticeably, a much quicker return to calm after upset.&rdquo;</p><cite>A member</cite></blockquote>
+    </div>
+  </div>
+</section>
+<section id="questions">
+  <div class="snb-page">
+    <h2>Questions.</h2>
+      <div class="ua-qa"><h3>What happened to the Unstucking Academy?</h3><p>It moved into the Stuck Not Broken app. The Pathway, practices, live events and community are all there now, on any device.</p></div>
+      <div class="ua-qa"><h3>I was a member in Circle. What do I do?</h3><p>Sign in to the app with the same email you use in Circle. Your access and credit carry over.</p></div>
+      <div class="ua-qa"><h3>What&rsquo;s the difference between the plans?</h3><p>Both have the full Unstucking Pathway and every practice. Co-Regulator adds live practice with me, the monthly Q&amp;A and the community.</p></div>
+      <div class="ua-qa"><h3>Can I switch plans later?</h3><p>Yes, anytime in the app&rsquo;s settings.</p></div>
+      <div class="ua-qa"><h3>Can I cancel?</h3><p>Yes, anytime. You keep access until the end of what you paid for.</p></div>
+      <div class="ua-qa"><h3>Is this therapy?</h3><p>No. It&rsquo;s a great supplement to therapy, not a replacement. If you&rsquo;re in crisis, call or text 988.</p></div>
+  </div>
+</section>
+<section id="start">
+  <div class="snb-page">
+    <h2>Start where you are.</h2>
+    <p>Try a free practice first, or pick a plan when you&rsquo;re ready.</p>
+    <div class="ua-cta"><a class="snb-btn" href="#plans" data-ga-cta="academy_compare_close">Compare the plans</a></div>
   </div>
 </section>
 </div>
