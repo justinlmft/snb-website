@@ -506,6 +506,7 @@
   .ap-reasons h3{font-size:20px; line-height:28px; margin:0 0 var(--space-bound)}
   .ap-reasons p{font-size:16px; line-height:24px; margin:0; color:var(--secondary-label)}
   .ap-root .ap-reasons figure{margin:var(--space-group) 0 0} .ap-root .ap-reasons figure img{max-width:260px; width:100%; height:auto}
+  .ap-reasons > div:has(> figure){display:flex; flex-direction:column} .ap-root .ap-reasons > div > figure{margin-top:auto; padding-top:var(--space-group)}
   .ap-stats{grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:var(--space-block)}
   .ap-root .ap-reasons p.ap-stat-num{font-size:clamp(48px,7vw,72px); line-height:1; letter-spacing:-.03em; font-weight:600; color:var(--label); margin:0 0 var(--space-bound)}
   @media (max-width:719.98px){ .ap-reasons{grid-template-columns:1fr; row-gap:var(--space-group)} }
@@ -1037,7 +1038,7 @@
       <div class="snb-col">
         <h4>Connect</h4>
         <ul>
-          <li><a href="mailto:justin@stucknotbroken.com">justin@stucknotbroken.com</a></li>
+          <li><a href="mailto:justin@stucknotbroken.com?subject=Question%20from%20the%20website" data-snb-mail>justin@stucknotbroken.com</a></li>
           <li><a href="https://www.youtube.com/channel/UCduAkQrvmvWq2oy8aJSNcEQ">YouTube</a></li>
           <li><a href="https://www.instagram.com/justinlmft">Instagram</a></li>
           <li><a href="https://www.linkedin.com/in/justinlmft/">LinkedIn</a></li>

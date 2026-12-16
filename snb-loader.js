@@ -126,3 +126,39 @@
     }
   }, true);
 })();
+
+/* ============================================================================
+   snb-mail-subject (added 2026-12-16, Justin): the shared footer's email link
+   (a[data-snb-mail]) ships with a general subject. On click, swap in a subject
+   that says which page it came from, so Justin's inbox shows what each email
+   is about. Body links on a page carry their own fixed subject and are left
+   alone. JS off => the general subject stays. Nothing leaks to window.
+============================================================================ */
+(function () {
+  'use strict';
+  if (document.__snbMailBound) return;
+  document.__snbMailBound = true;
+  var SUBJECTS = {
+    'page-therapy': 'Therapy question',
+    'page-stockton-therapist': 'Therapy question',
+    'page-coaching': 'Coaching question',
+    'page-professional': 'Professional consultation question',
+    'page-speaking': 'Speaking request',
+    'page-app': 'App question',
+    'page-app-support': 'App support',
+    'page-app-privacy': 'Privacy question',
+    'page-app-terms': 'App terms question',
+    'page-books': 'Books question',
+    'page-unstucking-academy': 'Membership question',
+    'page-safety-simplified': 'Safety Simplified question',
+    'page-self-regulation-simplified': 'Self-Regulation Simplified question'
+  };
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var a = t && t.closest ? t.closest('a[data-snb-mail]') : null;
+    if (!a) return;
+    var page = a.closest('[data-snb-include^="page-"]');
+    var s = page && SUBJECTS[page.getAttribute('data-snb-include')];
+    if (s) a.setAttribute('href', 'mailto:justin@stucknotbroken.com?subject=' + encodeURIComponent(s));
+  }, true);
+})();
