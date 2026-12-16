@@ -153,12 +153,24 @@
     'page-safety-simplified': 'Safety Simplified question',
     'page-self-regulation-simplified': 'Self-Regulation Simplified question'
   };
+  // stucknotbroken.com (Cloudflare build) inlines pages, so there is no page
+  // slot there: match the address instead.
+  var PATHS = {
+    '/therapy': 'page-therapy', '/stockton-therapist-justin-sunseri': 'page-stockton-therapist',
+    '/coaching': 'page-coaching', '/professional': 'page-professional',
+    '/speaking': 'page-speaking', '/app': 'page-app', '/app-support': 'page-app-support',
+    '/app-privacy': 'page-app-privacy', '/app-terms': 'page-app-terms', '/books': 'page-books',
+    '/unstuckingacademy': 'page-unstucking-academy', '/safety-simplified': 'page-safety-simplified',
+    '/self-regulation-simplified': 'page-self-regulation-simplified'
+  };
   document.addEventListener('click', function (e) {
     var t = e.target;
     var a = t && t.closest ? t.closest('a[data-snb-mail]') : null;
     if (!a) return;
     var page = a.closest('[data-snb-include^="page-"]');
-    var s = page && SUBJECTS[page.getAttribute('data-snb-include')];
+    var key = page ? page.getAttribute('data-snb-include')
+      : PATHS[location.pathname.replace(/\.html$/, '').replace(/\/+$/, '')];
+    var s = key && SUBJECTS[key];
     if (s) a.setAttribute('href', 'mailto:justin@stucknotbroken.com?subject=' + encodeURIComponent(s));
   }, true);
 })();
