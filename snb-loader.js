@@ -139,9 +139,9 @@
   if (document.__snbMailBound) return;
   document.__snbMailBound = true;
   var SUBJECTS = {
-    'page-therapy': 'Therapy question',
-    'page-stockton-therapist': 'Therapy question',
-    'page-coaching': 'Coaching question',
+    'page-therapy': 'Therapy or coaching inquiry',
+    'page-stockton-therapist': 'Therapy or coaching inquiry',
+    'page-coaching': 'Therapy or coaching inquiry',
     'page-professional': 'Professional consultation question',
     'page-speaking': 'Speaking request',
     'page-app': 'App question',
