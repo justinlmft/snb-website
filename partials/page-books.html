@@ -107,7 +107,11 @@
   .bk-root .bk-q h3{font-size:18px;margin:0}
   .bk-root .bk-q .bk-a{padding:0 0 var(--sp-5);margin-left:calc(4ch + var(--sp-5));overflow:hidden}
   .bk-root .bk-q .bk-a p{font-size:16px;line-height:24px;color:var(--ink-80);max-width:600px;margin:0}
-  @media (max-width:719.98px){.bk-root .bk-q .bk-a{margin-left:0}}
+  /* phones (W16, 2026-12-30): number in column 1 of 4, question from column 2, + at the right edge; the answer keeps the full width */
+  @media (max-width:719.98px){
+    .bk-root .bk-q summary{grid-template-columns:calc((100% - 3 * var(--gap)) / 4) minmax(0,1fr) auto;column-gap:var(--gap)}
+    .bk-root .bk-q .bk-a{margin-left:0}
+  }
   /* Swiss grid W13 (2026-11-04): Q&A on the lead-in pattern from 720 up: 12 columns, --gap; number span 1, question and answer from column 2 (span 10), + on column 12 */
   @media (min-width:720px){
     .bk-root .bk-q summary{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}

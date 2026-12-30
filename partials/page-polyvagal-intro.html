@@ -191,10 +191,10 @@
   .pv-root .pv-btn:active{transform:scale(.985)}
   .pv-root .pv-btn::after{content:"\2192";color:inherit;transition:transform var(--dur) var(--ease)}   /* button arrow matches text, NOT colored/sky */
   .pv-root .pv-btn:hover::after{transform:translateX(3px)}
-  /* three book covers: equal HEIGHT so differing aspect ratios line up top + bottom. Flat (05). */
-  .pv-root .pv-books{display:flex;gap:var(--space-group);margin:var(--space-block) 0 var(--space-bound);align-items:flex-end;flex-wrap:wrap}
-  .pv-root .pv-books a{display:block}
-  .pv-root .pv-books img{height:clamp(180px,26vw,260px);width:auto;border-radius:6px;border:1px solid var(--separator)}
+  /* three book covers: on the 12 columns (W17, 2026-12-30), 3 columns each from column 1, so they start on columns 1, 4 and 7. One 2:3 shape keeps tops and bottoms level. Flat (05). */
+  .pv-root .pv-books{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);margin:var(--space-block) 0 var(--space-bound);align-items:start}
+  .pv-root .pv-books a{display:block;grid-column:span 3;min-width:0}
+  .pv-root .pv-books img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px;border:1px solid var(--separator)}
   /* next steps: plain columns, no cards (mirrors the rest of the page) */
   /* grid W6 (2026-10-28): the pair sits on the 12 columns, 6 + 6 with --gap (no free cap), so step 2 starts on column 7 */
   .pv-root .pv-steps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--space-block) var(--gap);margin-top:var(--space-block)}
@@ -208,7 +208,8 @@
     .pv-root .pv-step{grid-column:1/-1}
     .pv-root .pv-res li{flex-direction:column;gap:0}
     .pv-root .pv-kind{width:auto;line-height:16px}
-    .pv-root .pv-books{gap:var(--space-stack)}
+    .pv-root .pv-books{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .pv-root .pv-books a{grid-column:auto}
   }
   @media (prefers-reduced-motion:reduce){
     .pv-root .pv-res a::after,.pv-root .pv-btn,.pv-root .pv-btn::after,.pv-root .pv-step a.pv-go::after{transition:none}

@@ -364,7 +364,7 @@
   }
   .ap-plans > .ap-plan{grid-column:span 4
   }
-  @media (min-width:720px) and (max-width:959.98px){ .ap-plans > .ap-plan{grid-column:span 6} .ap-plans > .ap-plan:last-child{grid-column:1 / -1} }
+  @media (min-width:720px) and (max-width:1000px){ .ap-plans > .ap-plan{grid-column:span 6} .ap-plans > .ap-plan:last-child{grid-column:1 / -1} }
   @media (max-width:719.98px){ .ap-plans > .ap-plan{grid-column:1 / -1} .ap-plans{row-gap:var(--space-block)} }
   .ap-plan{
     position:relative; display:flex; flex-direction:column;
@@ -414,15 +414,19 @@
   .ap-q h3{ font-size:18px; line-height:24px; margin:0 }
   .ap-q .ap-a{ padding:0 0 var(--sp-5); margin-left:calc(3ch + var(--sp-5)); overflow:hidden }
   .ap-q .ap-a p{ margin:0; color:var(--secondary-label); max-width:none }
-  @media (max-width:719.98px){ .ap-q .ap-a{ margin-left:0 } }
-  /* Swiss grid W13 (2026-11-04): the Q&A block is 8 page columns wide (--cols8), so its rows use those 8 columns with --gap
-     from 720 up: number span 1, question and answer from column 2 (span 6), + on column 8. Every start lands on a page column line. */
+  /* phones (W16, 2026-12-30): number in column 1 of 4, question from column 2, + at the right edge; the answer keeps the full width */
+  @media (max-width:719.98px){
+    .ap-q summary{ grid-template-columns:calc((100% - 3 * var(--gap)) / 4) minmax(0,1fr) auto; column-gap:var(--gap) }
+    .ap-q .ap-a{ margin-left:0 }
+  }
+  /* Swiss grid W19 (2026-12-30): the Q&A block is the full 12 columns, so its rows use those 12 with --gap from 720 up
+     (same as Books): number span 1, question and answer from column 2 (span 10), + on column 12. */
   @media (min-width:720px){
-    .ap-q summary{ grid-template-columns:repeat(8,minmax(0,1fr)); column-gap:var(--gap) }
+    .ap-q summary{ grid-template-columns:repeat(12,minmax(0,1fr)); column-gap:var(--gap) }
     .ap-q summary .ap-qn{ grid-column:1/span 1 }
-    .ap-q summary h3{ grid-column:2/span 6; min-width:0 }
-    .ap-q summary::after{ grid-column:8; justify-self:end }
-    .ap-q .ap-a{ margin-left:calc((100% - 7 * var(--gap)) / 8 + var(--gap)) }
+    .ap-q summary h3{ grid-column:2/span 10; min-width:0 }
+    .ap-q summary::after{ grid-column:12; justify-self:end }
+    .ap-q .ap-a{ margin-left:calc((100% - 11 * var(--gap)) / 12 + var(--gap)) }
   }
   @media (prefers-reduced-motion:reduce){
     .ap-q .ap-a{ transition:none }
